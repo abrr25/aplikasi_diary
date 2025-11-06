@@ -1,0 +1,162 @@
+/* Reset dasar */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica,
+    Arial, sans-serif;
+  background-color: #f4f7f6;
+  color: #333;
+  line-height: 1.6;
+}
+
+.container {
+  max-width: 800px;
+  margin: 30px auto;
+  padding: 20px;
+  background-color: #ffffff;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+h1,
+h2 {
+  color: #2c3e50;
+  margin-bottom: 20px;
+}
+
+h1 {
+  text-align: center;
+  border-bottom: 2px solid #e0e0e0;
+  padding-bottom: 10px;
+}
+
+/* Formulir Catatan */
+.note-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  margin-bottom: 30px;
+  padding: 20px;
+  background-color: #fdfdfd;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+}
+
+.note-form input[type="text"],
+.note-form textarea {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 16px;
+  font-family: inherit;
+}
+
+.note-form textarea {
+  resize: vertical;
+}
+
+.note-form button {
+  padding: 12px 20px;
+  font-size: 16px;
+  font-weight: bold;
+  color: #fff;
+  background-color: #3498db;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  align-self: flex-start;
+}
+
+.note-form button:hover {
+  background-color: #2980b9;
+}
+
+/* Tombol Batal di Halaman Edit */
+.back-link {
+  display: inline-block;
+  padding: 10px 20px;
+  font-size: 16px;
+  color: #7f8c8d;
+  background-color: #ecf0f1;
+  border: none;
+  border-radius: 6px;
+  text-decoration: none;
+  text-align: center;
+  transition: background-color 0.3s ease;
+  margin-top: -5px;
+  align-self: flex-start;
+}
+
+.back-link:hover {
+  background-color: #bdc3c7;
+  color: #2c3e50;
+}
+
+/* Daftar Catatan */
+.notes-list {
+  display: grid;
+  gap: 20px;
+}
+
+.note-item {
+  background-color: #ffffff;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  padding: 20px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+}
+
+.note-item h3 {
+  margin-bottom: 10px;
+  color: #2980b9;
+}
+
+.note-item p {
+  margin-bottom: 15px;
+  white-space: pre-wrap;
+}
+
+.note-item small {
+  display: block;
+  color: #7f8c8d;
+  margin-bottom: 15px;
+}
+
+.note-actions {
+  display: flex;
+  gap: 10px;
+}
+
+.note-actions a {
+  text-decoration: none;
+  padding: 6px 12px;
+  border-radius: 5px;
+  font-weight: 500;
+  transition: background-color 0.3s ease;
+}
+
+/* Tombol Edit */
+.note-actions a[href*="edit.php"] {
+  background-color: #f39c12;
+  color: #fff;
+}
+
+.note-actions a[href*="edit.php"]:hover {
+  background-color: #e67e22;
+}
+
+/* Tombol Hapus */
+.note-actions a[href*="delete.php"] {
+  background-color: #e74c3c;
+  color: #fff;
+}
+
+.note-actions a[href*="delete.php"]:hover {
+  background-color: #c0392b;
+}
